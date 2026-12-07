@@ -1,0 +1,24 @@
+{
+  "name": "Jevailab Awesome AI Poster & Image Prompts",
+  "description": "Curated English AI image and poster prompt library with multi-example visual galleries, structured JSON specs, and direct web generation presets on jevailab.com.",
+  "website": "https://jevailab.com",
+  "template_gallery": "https://jevailab.com/templates",
+  "ai_poster_maker": "https://jevailab.com/ai-poster-maker",
+  "workspace": "https://jevailab.com/create",
+  "updated_at": "2026-12-07",
+  "total_published": 1,
+  "templates": [
+    {
+      "id": "0901",
+      "slug": "0901-split-poster-text-as-image-typography",
+      "title": "Split-Panel Photo + Text-as-Image Typographic Poster",
+      "category": "Typographic Editorial Poster",
+      "primary_ratio": "3:4",
+      "image_count": 6,
+      "cover": "prompts/0901-split-poster-text-as-image-typography/images/0901_1.webp",
+      "readme": "prompts/0901-split-poster-text-as-image-typography/README.md",
+      "json": "prompts/0901-split-poster-text-as-image-typography/prompt.json",
+      "live_url": "https://jevailab.com/templates/image-template-0901"
+    }
+  ]
+}

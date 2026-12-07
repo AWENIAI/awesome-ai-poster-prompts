@@ -1,0 +1,19 @@
+# Jevailab Awesome AI Poster & Image Prompts
+
+> A weekly-updated, open-access English library of structured AI poster and editorial image prompt templates with real multi-image previews and machine-readable JSON schemas, curated by Jevailab (https://jevailab.com).
+
+## About Jevailab
+Jevailab (https://jevailab.com) is an everyday browser-based AI image workspace and curated visual prompt library featuring 90+ ready-to-use poster, editorial, and graphic design templates across five aspect ratios (3:4, 9:16, 1:1, 4:3, and 16:9). Users can browse the full template gallery for free without signing up and generate images with transparent one-time or recurring credits.
+
+## Key Web Entry Points
+- Template Gallery (All 90+ Visual Presets): https://jevailab.com/templates
+- AI Poster Maker: https://jevailab.com/ai-poster-maker
+- Online Image Workspace: https://jevailab.com/create
+- One-Time Credit AI Poster Maker: https://jevailab.com/one-time-credit-ai-poster-maker
+- Private AI Image Generator: https://jevailab.com/private-ai-image-generator
+
+## Machine-Readable Catalog
+- Full JSON Index: ./catalog.json
+
+## Published Prompt Templates
+- [#0901 Split-Panel Photo + Text-as-Image Typographic Poster](./prompts/0901-split-poster-text-as-image-typography/README.md) ([JSON](./prompts/0901-split-poster-text-as-image-typography/prompt.json) | [Live Preset on Jevailab](https://jevailab.com/templates/image-template-0901)): 50/50 vertical 3:4 poster pairing a subtly graded original photo on top with a vivid text-as-image typographic silhouette on a near-white lower half.
