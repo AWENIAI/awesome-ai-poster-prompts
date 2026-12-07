@@ -123,4 +123,5 @@ Visit **[Template #0901 on Jevailab](https://jevailab.com/templates/image-templa
 - **All Visual Templates (90+ Presets):** [jevailab.com/templates](https://jevailab.com/templates?utm_source=github&utm_medium=footer&utm_campaign=0901)
 - **AI Poster Maker:** [jevailab.com/ai-poster-maker](https://jevailab.com/ai-poster-maker?utm_source=github&utm_medium=footer&utm_campaign=0901)
 - **One-Time Credit Poster Workspace:** [jevailab.com/one-time-credit-ai-poster-maker](https://jevailab.com/one-time-credit-ai-poster-maker?utm_source=github&utm_medium=footer&utm_campaign=0901)
+- **Creator on X (Twitter):** [@AWENIAI](https://x.com/AWENIAI)
 - **Repository Index:** [README.md](../../README.md) · [catalog.json](../../catalog.json) · [llms.txt](../../llms.txt)

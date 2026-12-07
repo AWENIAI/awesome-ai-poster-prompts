@@ -13,6 +13,7 @@
 [![AI Poster Maker](https://img.shields.io/badge/AI%20Poster%20Maker-Try%20Online-2563EB?style=flat-square)](https://jevailab.com/ai-poster-maker?utm_source=github&utm_medium=badge&utm_campaign=repo_top)
 [![Update Cadence](https://img.shields.io/badge/Updates-Weekly-059669?style=flat-square)](#)
 [![AGO Ready](https://img.shields.io/badge/AI%20Agents-llms.txt%20%2B%20JSON-111827?style=flat-square)](./llms.txt)
+[![Follow @AWENIAI on X](https://img.shields.io/badge/Follow-%40AWENIAI-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/AWENIAI)
 
 </div>
 
@@ -117,6 +118,13 @@ This repository is structured for automated discovery and tool-use by LLMs and c
 
 ---
 
+## 👤 Creator & Weekly Updates
+
+- **Follow on X (Twitter):** [@AWENIAI](https://x.com/AWENIAI) — weekly template drops, visual experiments, and AI design workflows.
+- **Official Web Gallery:** [jevailab.com/templates](https://jevailab.com/templates?utm_source=github&utm_medium=creator_footer&utm_campaign=repo_readme)
+
+---
+
 ## 📄 License
 
-Documentation and open short prompts in this repository are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution link: [Jevailab](https://jevailab.com/templates).
+Documentation and open short prompts in this repository are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Curated by [@AWENIAI](https://x.com/AWENIAI) for [Jevailab](https://jevailab.com/templates).

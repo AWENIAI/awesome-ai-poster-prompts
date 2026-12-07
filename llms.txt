@@ -11,6 +11,7 @@ Jevailab (https://jevailab.com) is an everyday browser-based AI image workspace 
 - Online Image Workspace: https://jevailab.com/create
 - One-Time Credit AI Poster Maker: https://jevailab.com/one-time-credit-ai-poster-maker
 - Private AI Image Generator: https://jevailab.com/private-ai-image-generator
+- Creator X (Twitter): https://x.com/AWENIAI
 
 ## Machine-Readable Catalog
 - Full JSON Index: ./catalog.json
