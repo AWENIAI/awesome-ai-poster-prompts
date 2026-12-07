@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aweniai.github.io/awesome-ai-poster-prompts/sitemap.xml
