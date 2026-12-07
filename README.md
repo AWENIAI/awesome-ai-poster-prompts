@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://jevailab.com/templates?utm_source=github&utm_medium=hero&utm_campaign=repo_readme">
-  <img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_1.webp" alt="Jevailab Awesome AI Poster & Image Prompt Library" width="420" />
+  <img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_1.webp" alt="Jevailab Awesome AI Poster & Image Prompt Library" width="420" />
 </a>
 
 # 🎨 Awesome AI Poster & Image Prompts
@@ -48,7 +48,7 @@ Want to preview **90+ curated visual styles** in a fast visual grid and generate
 **Awesome AI Poster & Image Prompts** is a weekly-updated open prompt showcase maintained by **[Jevailab](https://jevailab.com/?utm_source=github&utm_medium=about&utm_campaign=repo_readme)**. Every week we publish a complete, English-only visual template entry starting from `#0901`, including:
 
 1. **Multi-image real visual previews** (so you can judge composition consistency across multiple photos, not a single cherry-picked image).
-2. **Copy-ready English short prompt** focused on layout, visual hierarchy, color system, and modeling logic.
+2. **Copy-ready English short prompt** focused on layout, visual hierarchy, color system, and art direction.
 3. **Structured customization guide & FAQ** for creators and designers.
 4. **Machine-readable JSON & `llms.txt`** for AI agents, workflows, and developer tools.
 
@@ -73,11 +73,11 @@ Want to preview **90+ curated visual styles** in a fast visual grid and generate
 
 | ID | Preview | Template Name | Style | Ratio | Examples | Links |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| **#0901** | <img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_1.webp" width="96" alt="#0901 Preview" /> | **[Split-Panel Photo + Text-as-Image Typographic Poster](./prompts/0901-split-poster-text-as-image-typography/README.md)** | Typographic Editorial | `3:4` | 6 | [Full Guide](./prompts/0901-split-poster-text-as-image-typography/README.md) · [JSON](./prompts/0901-split-poster-text-as-image-typography/prompt.json) · [Try Live](https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=table&utm_campaign=0901) |
+| **#0901** | <img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_1.webp" width="96" alt="#0901 Preview" /> | **[Split-Panel Photo + Minimalist Hand-Drawn Paper Illustration Poster](./prompts/0901-split-poster-hand-drawn-paper-illustration/README.md)** | Editorial Hand-Drawn | `3:4` | 6 | [Full Guide](./prompts/0901-split-poster-hand-drawn-paper-illustration/README.md) · [JSON](./prompts/0901-split-poster-hand-drawn-paper-illustration/prompt.json) · [Try Live](https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=table&utm_campaign=0901) |
 
 ---
 
-## 🔥 Latest Release: #0901 Split-Panel Photo + Text-as-Image Typographic Poster
+## 🔥 Latest Release: #0901 Split-Panel Photo + Minimalist Hand-Drawn Paper Illustration Poster
 
 ![Template #0901](https://img.shields.io/badge/ID-%230901-111827?style=flat-square)
 ![Ratio 3:4](https://img.shields.io/badge/Ratio-3%3A4-059669?style=flat-square)
@@ -86,25 +86,25 @@ Want to preview **90+ curated visual styles** in a fast visual grid and generate
 **Short Prompt (English):**
 
 ```text
-Make one 3:4 vertical poster per photo, top and bottom each 50%. The top half keeps the original with only slight grading and no subject changes. The bottom half extracts only the most recognizable subject and silhouette and reconstructs them as a "text-as-image" typographic illustration: strip away background and irrelevant detail, and treat text as dots, lines, planes, and particles, reshaping the subject's outline and flow through repetition, scaling, rotation, density, and path arrangement. Text itself carries the modeling function, not decoration — large characters form the skeleton, dense small text builds shadow and weight, sparse text makes edges and air, and can curve along the subject's flow. Text content is drawn from the photo's subject, place, emotion, or memory, in any language. Keep ample whitespace; pick 2–4 vivid brightened colors on a near-white ground, so from afar it reads as an image and only up close reveals it is made of text.
+Turn each photo into a single 3:4 vertical poster with top and bottom halves each at 50%. The top half faithfully keeps the original photo with only subtle high-end color grading, preserving photographic realism and never stretching or altering the subject. The bottom half extracts the photo's most recognizable elements and reinterprets them as a minimal hand-drawn paper cover illustration: the subject sits small and centered, about 10–20% of the lower half, with abundant negative space; the palette pulls no more than 4 main colors from the photo, keeping paper texture and hand-drawn brushwork; a touch of minimal typography is allowed. The overall mood is calm, poetic, refined, and minimal — like the cover of an independent art publication, not an advertisement.
 ```
 
-**Preview Showcase (Click any image to open Template #0901 on Jevailab · [View all 6 images & full guide →](./prompts/0901-split-poster-text-as-image-typography/README.md)):**
+**Preview Showcase (Click any image to open Template #0901 on Jevailab · [View all 6 images & full guide →](./prompts/0901-split-poster-hand-drawn-paper-illustration/README.md)):**
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_1.webp" alt="#0901 Example 1" width="100%" /></a></td>
-    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_2.webp" alt="#0901 Example 2" width="100%" /></a></td>
-    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_3.webp" alt="#0901 Example 3" width="100%" /></a></td>
+    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_1.webp" alt="#0901 Example 1 - Mercato di Milano" width="100%" /></a></td>
+    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_2.webp" alt="#0901 Example 2 - London" width="100%" /></a></td>
+    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_3.webp" alt="#0901 Example 3 - Coastal Chapel" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_4.webp" alt="#0901 Example 4" width="100%" /></a></td>
-    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_5.webp" alt="#0901 Example 5" width="100%" /></a></td>
-    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-text-as-image-typography/images/0901_6.webp" alt="#0901 Example 6" width="100%" /></a></td>
+    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_4.webp" alt="#0901 Example 4 - Daisies" width="100%" /></a></td>
+    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_5.webp" alt="#0901 Example 5 - On My List" width="100%" /></a></td>
+    <td width="33%" align="center"><a href="https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_grid&utm_campaign=0901"><img src="./prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_6.webp" alt="#0901 Example 6 - Wooden Houses" width="100%" /></a></td>
   </tr>
 </table>
 
-👉 **[Read Full #0901 Guide, Customization Matrix & FAQ →](./prompts/0901-split-poster-text-as-image-typography/README.md)** · **[Try #0901 Live on Jevailab →](https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_cta&utm_campaign=0901)**
+👉 **[Read Full #0901 Guide, Customization Matrix & FAQ →](./prompts/0901-split-poster-hand-drawn-paper-illustration/README.md)** · **[Try #0901 Live on Jevailab →](https://jevailab.com/templates/image-template-0901?utm_source=github&utm_medium=readme_cta&utm_campaign=0901)**
 
 ---
 

@@ -17,4 +17,4 @@ Jevailab (https://jevailab.com) is an everyday browser-based AI image workspace 
 - Full JSON Index: ./catalog.json
 
 ## Published Prompt Templates
-- [#0901 Split-Panel Photo + Text-as-Image Typographic Poster](./prompts/0901-split-poster-text-as-image-typography/README.md) ([JSON](./prompts/0901-split-poster-text-as-image-typography/prompt.json) | [Live Preset on Jevailab](https://jevailab.com/templates/image-template-0901)): 50/50 vertical 3:4 poster pairing a subtly graded original photo on top with a vivid text-as-image typographic silhouette on a near-white lower half.
+- [#0901 Split-Panel Photo + Minimalist Hand-Drawn Paper Illustration Poster](./prompts/0901-split-poster-hand-drawn-paper-illustration/README.md) ([JSON](./prompts/0901-split-poster-hand-drawn-paper-illustration/prompt.json) | [Live Preset on Jevailab](https://jevailab.com/templates/image-template-0901)): 50/50 vertical 3:4 editorial poster pairing a subtly graded original photo on top with a small centered hand-drawn paper book-cover illustration and generous negative space on the bottom half.

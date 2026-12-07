@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "id": "0901",
+  "slug": "0901-split-poster-hand-drawn-paper-illustration",
+  "title": "Split-Panel Photo + Minimalist Hand-Drawn Paper Illustration Poster",
+  "category": "Editorial Hand-Drawn Poster",
+  "tags": [
+    "split-panel poster",
+    "hand-drawn illustration",
+    "paper texture",
+    "minimalist poster",
+    "3:4 vertical poster",
+    "editorial book cover",
+    "photo to illustration",
+    "ai poster prompt"
+  ],
+  "aspect_ratios": {
+    "primary": "3:4",
+    "supported_on_jevailab": ["3:4", "9:16", "1:1", "4:3", "16:9"]
+  },
+  "summary": "A 50/50 vertical split-panel poster template that keeps the original photo on the top half with subtle editorial color grading and reinterprets the core subject on the bottom half as a small, centered minimalist hand-drawn illustration on warm textured paper with abundant negative space.",
+  "short_prompt": "Turn each photo into a single 3:4 vertical poster with top and bottom halves each at 50%. The top half faithfully keeps the original photo with only subtle high-end color grading, preserving photographic realism and never stretching or altering the subject. The bottom half extracts the photo's most recognizable elements and reinterprets them as a minimal hand-drawn paper cover illustration: the subject sits small and centered, about 10–20% of the lower half, with abundant negative space; the palette pulls no more than 4 main colors from the photo, keeping paper texture and hand-drawn brushwork; a touch of minimal typography is allowed. The overall mood is calm, poetic, refined, and minimal — like the cover of an independent art publication, not an advertisement.",
+  "images": [
+    "images/0901_1.webp",
+    "images/0901_2.webp",
+    "images/0901_3.webp",
+    "images/0901_4.webp",
+    "images/0901_5.webp",
+    "images/0901_6.webp"
+  ],
+  "links": {
+    "template_detail": "https://jevailab.com/templates/image-template-0901",
+    "template_gallery": "https://jevailab.com/templates",
+    "ai_poster_maker": "https://jevailab.com/ai-poster-maker",
+    "workspace": "https://jevailab.com/create",
+    "creator_x": "https://x.com/AWENIAI"
+  },
+  "updated_at": "2026-12-07"
+}

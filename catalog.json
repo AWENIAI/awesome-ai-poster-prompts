@@ -11,14 +11,14 @@
   "templates": [
     {
       "id": "0901",
-      "slug": "0901-split-poster-text-as-image-typography",
-      "title": "Split-Panel Photo + Text-as-Image Typographic Poster",
-      "category": "Typographic Editorial Poster",
+      "slug": "0901-split-poster-hand-drawn-paper-illustration",
+      "title": "Split-Panel Photo + Minimalist Hand-Drawn Paper Illustration Poster",
+      "category": "Editorial Hand-Drawn Poster",
       "primary_ratio": "3:4",
       "image_count": 6,
-      "cover": "prompts/0901-split-poster-text-as-image-typography/images/0901_1.webp",
-      "readme": "prompts/0901-split-poster-text-as-image-typography/README.md",
-      "json": "prompts/0901-split-poster-text-as-image-typography/prompt.json",
+      "cover": "prompts/0901-split-poster-hand-drawn-paper-illustration/images/0901_1.webp",
+      "readme": "prompts/0901-split-poster-hand-drawn-paper-illustration/README.md",
+      "json": "prompts/0901-split-poster-hand-drawn-paper-illustration/prompt.json",
       "live_url": "https://jevailab.com/templates/image-template-0901"
     }
   ]
